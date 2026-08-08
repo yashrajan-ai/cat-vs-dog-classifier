@@ -3,13 +3,14 @@ import numpy as np
 from PIL import Image
 from tensorflow.keras.models import load_model
 from huggingface_hub import hf_hub_download
+import tensorflow as tf
 
 model_path = hf_hub_download(
     repo_id = "yashrajan/cat_vs_dog_classifier",
     filename ="cat_dog_model.keras"
 )
 st.title("Cat vs Dog Classifier")
-model = load_model(model_path)
+model = tf.keras.models.load_model(model_path)
 
 uploaded_file = st.file_uploader(
     "Upload an image of Cat or Dog",
