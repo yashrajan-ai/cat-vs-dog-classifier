@@ -2,9 +2,14 @@ import streamlit as st
 import numpy as np
 from PIL import Image
 from tensorflow.keras.models import load_model
+from huggingface_hub import hf_hub_download
 
+model_path = hf_hub_download(
+    repo_id = "yashrajan/cat_vs_dog_classifier",
+    filename ="cat_dog_model.keras"
+)
 st.title("Cat vs Dog Classifier")
-model = load_model("cat_dog_model.keras")
+model = load_model(model_path)
 
 uploaded_file = st.file_uploader(
     "Upload an image of Cat or Dog",
@@ -40,10 +45,4 @@ if uploaded_file is not None :
         )
         st.image(prediction_image, use_container_width=True)
         st.metric("Confidence", f"{confidence * 100 : .2f}%")
-
-    # st.subheader(f"Prediction: {label}")
-    #st.write(f"Confidence: {confidence * 100 : .2f}%")
-    # if label == "Dog":
-    #     st.image("images/dog_image.jpg",width=300,caption="Predicted Image")
-    # else :
-    #     st.image("images/cat_image.jpg",width=300,caption="Predicted Image")
+    
