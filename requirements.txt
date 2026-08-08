@@ -3,3 +3,4 @@ tensorflow
 numpy
 pillow
 PIL
+huggingface_hub
