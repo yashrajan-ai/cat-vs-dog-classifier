@@ -1,5 +1,4 @@
-streamlit
-tensorflow
-numpy
+streamlit==1.48.1
+tensorflow==2.21.0
 pillow
 huggingface_hub
