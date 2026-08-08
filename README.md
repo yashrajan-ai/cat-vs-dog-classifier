@@ -214,10 +214,10 @@ cat-vs-dog-classifier/
 ├── app.py
 ├── requirements.txt
 ├── README.md
-├── .gitignore
 │
-└── screenshots/
-    └── app.png
+└── images/
+    └── cat_image.jpg
+    └── dog_image.jpg
 ```
 
 The trained model is hosted on Hugging Face rather than being stored directly in the GitHub repository.
@@ -270,20 +270,6 @@ The application is deployed using **Streamlit Community Cloud**.
 ### 🚀 Live Application
 
 **[Open the deployed application](https://cat-vs-dog-classifier-1.streamlit.app/)**
-
----
-
-## 📸 Application Preview
-
-Add a screenshot of the deployed Streamlit application to:
-
-```text
-screenshots/app.png
-```
-
-Then display it here:
-
-![Cat vs Dog Classifier](screenshots/app.png)
 
 ---
 
