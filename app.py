@@ -39,11 +39,12 @@ if uploaded_file is not None :
             animal = "Cat"
             confidence = 1 - prediction
         st.markdown("### Predicted Animal : " f"{animal}")
-        prediction_image = (
-            "images/dog_image.jpg"
-            if animal == "Dog"
-            else "images/cat_image.jpg"
-        )
+        prediction_image = img
+        #(
+        #     "images/dog_image.jpg"
+        #     if animal == "Dog"
+        #     else "images/cat_image.jpg"
+        # )
         st.image(prediction_image, use_container_width=True)
         st.metric("Confidence", f"{confidence * 100 : .2f}%")
     
